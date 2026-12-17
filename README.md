@@ -23,7 +23,7 @@ Aplikasi **Mini SIAKAD** berbasis terminal/CLI menggunakan **Python Object-Orien
 | 1 | `Dika Pida Ismail` | `25552011148` | Project Lead |
 | 2 | `M Rafly Al Bukhari` | `25552011115` | Modul Admin |
 | 3 | `M Luthfi Afandi` | `25552011116` | Database Integration |
-| 4 | `M Rochim Tri Rabani` | `25552011098` | Modul Mahasiswa |
+| 4 | `M Rochim Tri Rabani` | `25552011123` | Modul Mahasiswa |
 | 4 | `Sindi Aulia` | `25552011098` | Modul Dosen |
 
 ---
